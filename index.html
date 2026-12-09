@@ -5,126 +5,356 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Delicious Bites Restaurant</title>
+    <title>Delicious Bites | Online Restaurant</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#">Delicious Bites</a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-egg-fried"></i> Delicious Bites
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Our Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a class="cart-link" href="#menu">
+                            <i class="bi bi-cart3"></i>
+                            Cart (<span id="cart-count">0</span>)
+                        </a>
+                    </li>
+
                 </ul>
             </div>
         </div>
     </nav>
 
 
-    <!-- HERO SECTION -->
-    <section class="hero d-flex align-items-center justify-content-center text-center" id="home">
-        <div class="hero-content">
-            <h1>Experience The Taste Of Excellence</h1>
-            <p>Fresh ingredients, delicious meals, unforgettable moments.</p>
-            <a href="#menu" class="btn btn-warning btn-lg">Explore Our Menu</a>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <div class="row">
+                <div class="col-lg-8">
+
+                    <span class="hero-label">WELCOME TO DELICIOUS BITES</span>
+
+                    <h1>Good Food.<br>Great Moments.</h1>
+
+                    <p>
+                        Discover delicious meals prepared with fresh
+                        ingredients and delivered with love.
+                    </p>
+
+                    <a href="#menu" class="btn main-btn">
+                        Order Now <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
         </div>
+
     </section>
 
 
-    <!-- MENU SECTION -->
-    <section class="container py-5" id="menu">
-        <h2 class="section-title">Our Special Menu</h2>
-        <p class="text-center mb-5">Discover our delicious selection of meals.</p>
+    <!-- ================= CATEGORIES ================= -->
+    <section class="categories-section py-5" id="categories">
 
-        <div class="row g-4">
-
-            <!-- FOOD 1 -->
-            <div class="col-12 col-md-6 col-lg-4">
-                <div class="card food-card h-100">
-                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" class="card-img-top" alt="Beef burger">
-
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Classic Beef Burger</h5>
-                        <p class="card-text">A juicy beef burger with fresh vegetables and special sauce.</p>
-                        <h5 class="price">KSh 850</h5>
-                    </div>
-                </div>
-            </div>
-
-            <!-- FOOD 2 -->
-            <div class="col-12 col-md-6 col-lg-4">
-                <div class="card food-card h-100">
-                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800" class="card-img-top" alt="Pasta">
-
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Italian Pasta</h5>
-                        <p class="card-text">Fresh pasta prepared with rich tomato sauce and herbs.</p>
-                        <h5 class="price">KSh 1,200</h5>
-                    </div>
-                </div>
-            </div>
-
-            <!-- FOOD 3 -->
-            <div class="col-12 col-md-6 col-lg-4">
-                <div class="card food-card h-100">
-                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800" class="card-img-top" alt="Healthy salad">
-
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Fresh Garden Salad</h5>
-                        <p class="card-text">A healthy mix of fresh vegetables and delicious dressing.</p>
-                        <h5 class="price">KSh 650</h5>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="about-section py-5" id="about">
         <div class="container">
-            <div class="row align-items-center g-4">
+
+            <div class="section-heading">
+                <span>EXPLORE OUR MENU</span>
+                <h2>Food Categories</h2>
+                <p>Find something delicious for every craving.</p>
+            </div>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-6 col-md-3">
+                    <a href="#menu" class="category-card">
+                        <i class="bi bi-egg-fried"></i>
+                        <h5>Burgers</h5>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <a href="#menu" class="category-card">
+                        <i class="bi bi-pie-chart"></i>
+                        <h5>Pizza</h5>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <a href="#menu" class="category-card">
+                        <i class="bi bi-cup-straw"></i>
+                        <h5>Drinks</h5>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <a href="#menu" class="category-card">
+                        <i class="bi bi-cake2"></i>
+                        <h5>Desserts</h5>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PRODUCTS / MENU ================= -->
+    <section class="products-section py-5" id="menu">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>FRESHLY PREPARED FOR YOU</span>
+                <h2>Our Popular Meals</h2>
+                <p>Explore our customer favourites.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- PRODUCT 1 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="product-card">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+                                alt="Classic beef burger">
+                            <span class="product-tag">Popular</span>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">BURGER</span>
+                            <h4>Classic Beef Burger</h4>
+                            <p>Juicy beef, fresh lettuce, tomatoes and our special sauce.</p>
+
+                            <div class="product-bottom">
+                                <span class="price">KSh 850</span>
+                                <button class="shop-btn" data-name="Classic Beef Burger">
+                                    Shop Now
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="product-card">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800"
+                                alt="Delicious pizza">
+                            <span class="product-tag">Best Seller</span>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">PIZZA</span>
+                            <h4>Cheese Lovers Pizza</h4>
+                            <p>Freshly baked pizza topped with cheese and delicious herbs.</p>
+
+                            <div class="product-bottom">
+                                <span class="price">KSh 1,200</span>
+                                <button class="shop-btn" data-name="Cheese Lovers Pizza">
+                                    Shop Now
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="product-card">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800"
+                                alt="Italian pasta">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">PASTA</span>
+                            <h4>Creamy Italian Pasta</h4>
+                            <p>Perfectly cooked pasta with a rich and creamy sauce.</p>
+
+                            <div class="product-bottom">
+                                <span class="price">KSh 1,000</span>
+                                <button class="shop-btn" data-name="Creamy Italian Pasta">
+                                    Shop Now
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="product-card">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800"
+                                alt="Fresh garden salad">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">SALAD</span>
+                            <h4>Fresh Garden Salad</h4>
+                            <p>A healthy combination of fresh vegetables and dressing.</p>
+
+                            <div class="product-bottom">
+                                <span class="price">KSh 650</span>
+                                <button class="shop-btn" data-name="Fresh Garden Salad">
+                                    Shop Now
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="product-card">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=800"
+                                alt="Chocolate milkshake">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">DRINKS</span>
+                            <h4>Chocolate Milkshake</h4>
+                            <p>A refreshing chocolate milkshake made with creamy milk.</p>
+
+                            <div class="product-bottom">
+                                <span class="price">KSh 450</span>
+                                <button class="shop-btn" data-name="Chocolate Milkshake">
+                                    Shop Now
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="product-card">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800"
+                                alt="Ice cream dessert">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">DESSERT</span>
+                            <h4>Vanilla Ice Cream</h4>
+                            <p>Deliciously smooth vanilla ice cream for a sweet finish.</p>
+
+                            <div class="product-bottom">
+                                <span class="price">KSh 350</span>
+                                <button class="shop-btn" data-name="Vanilla Ice Cream">
+                                    Shop Now
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about-section py-5" id="about">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
 
                 <div class="col-12 col-md-6">
-                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" class="img-fluid rounded about-img" alt="Restaurant dining area">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+                        class="img-fluid about-img"
+                        alt="Delicious Bites restaurant interior">
                 </div>
 
                 <div class="col-12 col-md-6">
-                    <h2>About Our Restaurant</h2>
+
+                    <span class="section-label">OUR STORY</span>
+
+                    <h2>More Than Just Food, It's An Experience.</h2>
+
                     <p>
                         Welcome to Delicious Bites, where great food meets
-                        excellent service. We believe that every meal should
-                        be an unforgettable experience.
+                        excellent service. We believe every meal should
+                        create a memorable experience.
                     </p>
 
                     <p>
-                        Our chefs use fresh ingredients to prepare delicious
-                        meals that bring people together. Whether you are
-                        visiting with family or friends, we are always happy
-                        to serve you.
+                        Our chefs use fresh ingredients to prepare
+                        delicious meals that bring people together.
+                        Whether you are visiting with family or friends,
+                        we are always happy to serve you.
                     </p>
 
-                    <a href="#contact" class="btn btn-warning">Contact Us</a>
+                    <a href="#contact" class="btn main-btn">Get In Touch</a>
+
                 </div>
 
             </div>
@@ -132,56 +362,103 @@
     </section>
 
 
-    <!-- CONTACT SECTION -->
-    <section class="container py-5" id="contact">
-        <h2 class="section-title">Get In Touch</h2>
-        <p class="text-center mb-4">We would love to hear from you.</p>
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact-section py-5" id="contact">
 
-        <div class="row justify-content-center">
-            <div class="col-12 col-md-8 col-lg-6">
+        <div class="container">
 
-                <form>
-                    <div class="mb-3">
-                        <label class="form-label">Your Name</label>
-                        <input type="text" class="form-control" placeholder="Enter your name" required>
-                    </div>
+            <div class="section-heading">
+                <span>WE ARE HERE FOR YOU</span>
+                <h2>Contact Us</h2>
+                <p>Have a question? Send us a message.</p>
+            </div>
 
-                    <div class="mb-3">
-                        <label class="form-label">Email Address</label>
-                        <input type="email" class="form-control" placeholder="Enter your email" required>
-                    </div>
+            <div class="row justify-content-center">
 
-                    <div class="mb-3">
-                        <label class="form-label">Your Message</label>
-                        <textarea class="form-control" rows="5" placeholder="Write your message..." required></textarea>
-                    </div>
+                <div class="col-12 col-md-8 col-lg-6">
 
-                    <button type="submit" class="btn btn-warning w-100">Send Message</button>
-                </form>
+                    <form id="contact-form">
 
+                        <div class="mb-3">
+                            <label for="customer-name" class="form-label">Your Name</label>
+                            <input type="text" id="customer-name"
+                                class="form-control" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="customer-email" class="form-label">Email Address</label>
+                            <input type="email" id="customer-email"
+                                class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="customer-message" class="form-label">Your Message</label>
+                            <textarea id="customer-message" class="form-control"
+                                rows="5" placeholder="Write your message..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn main-btn w-100">
+                            Send Message
+                        </button>
+
+                        <p id="contact-feedback" class="mt-3" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
             </div>
         </div>
     </section>
 
 
-    <!-- FOOTER -->
-    <footer class="footer text-center">
-        <div class="container">
-            <h4>Delicious Bites</h4>
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
 
-            <div class="social-icons">
-                <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+                    <h3>Delicious Bites</h3>
+                    <p>Fresh food. Great taste. Unforgettable moments.</p>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <h5>Quick Links</h5>
+                    <a href="#home">Home</a>
+                    <a href="#menu">Our Menu</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <h5>Follow Us</h5>
+
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
             </div>
 
-            <p class="mt-3">&copy; 2026 Delicious Bites. All Rights Reserved.</p>
+            <hr>
+
+            <p class="copyright">
+                &copy; 2026 Delicious Bites. All Rights Reserved.
+            </p>
+
         </div>
+
     </footer>
 
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
 
 </body>
 </html>
