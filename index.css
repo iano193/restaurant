@@ -1,0 +1,206 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    color: #ffc107;
+}
+
+.nav-link {
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px 40px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* SECTION TITLES */
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* MENU CARDS */
+.food-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.food-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.food-card .card-title {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.price {
+    color: #b87900;
+    font-weight: bold;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    background-color: #f8f5ef;
+}
+
+.about-section h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+/* CONTACT FORM */
+.form-control {
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 5px rgba(255,193,7,0.4);
+}
+
+/* BUTTONS */
+.btn-warning {
+    font-weight: bold;
+    border: none;
+    padding: 12px 25px;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #212529;
+    color: white;
+    padding: 40px 0 20px;
+}
+
+.footer h4 {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 25px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ffc107;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .about-section h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .food-card img {
+        height: 200px;
+    }
+
+}
